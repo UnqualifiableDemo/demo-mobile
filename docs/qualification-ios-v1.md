@@ -47,3 +47,19 @@ Les captures sur iPhone 14 Pro montrent le fond papier, les bandeaux encre avec 
 ## Verdict
 
 **GO pour le développement des tests Robot Framework dans `demo-automation`.** La build Release fonctionne sur iPhone physique. Les contrôles interactifs du parcours sont identifiables et les états métier peuvent être vérifiés après action. Le contrat documente les sélecteurs testés, le geste de fermeture du clavier et le changement de type du menu. Les huit tests Flutter passent. La qualification a utilisé la build V1 existante et les mécanismes du POC.
+
+## Requalification de la build 1.0.0+2 — 28 novembre 2026
+
+| Contrôle | Résultat |
+|---|---|
+| Manifeste | `version: 1.0.0+2`, sans autre modification du code, des ressources ou du thème |
+| `dart format lib test` | 11 fichiers contrôlés, 0 modifié |
+| `flutter analyze` | Aucun problème |
+| `flutter test` | 8 tests réussis |
+| Verrou | `flutter pub get --enforce-lockfile --offline` réussi, `pubspec.lock` identique octet par octet |
+| `flutter build web` | Build `1.0.0`, numéro `2` dans `build/web/version.json` |
+| Compilation Release | `flutter build ios --release --no-codesign`, puis `xcodebuild` Release avec l’équipe Apple fournie localement |
+| Signature | `codesign --verify --deep --strict` réussi, équipe identique au certificat local |
+| Installation et version | Installation `devicectl` réussie. Version installée `1.0.0`, build `2` |
+| Lancement | Réussi avec `devicectl device process launch`, hors débogueur |
+| MOB‑01 | 1 essai, 3 exécutions consécutives et 1 essai avec aperçu QuickTime, tous réussis |

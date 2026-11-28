@@ -1,10 +1,11 @@
 # Journal des changements
 
-## En développement
+## v1.0.0 — 2026-11-29
 
 - Gestion des clients en mémoire, avec formulaire partagé, confirmations et suppression par glissement bidirectionnel.
-- Thème Unqualifiable, police Jost locale et contrat sémantique pour Appium.
+- Interface conforme au design system Un-Quali-Fiable, police Jost locale et contrat d’accessibilité iOS pour Appium.
 - Cibles iOS et Web, tests développeur et documentation V1.
+- Version du manifeste portée à `1.0.0+2`, build iOS Release signée et requalifiée sur iPhone avec MOB‑01, sans changement fonctionnel ni graphique.
 
 ## 0.1.0 — 2026-11-28
 

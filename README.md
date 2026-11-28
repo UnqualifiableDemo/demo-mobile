@@ -1,6 +1,6 @@
 # Unqualifiable Demo
 
-Application Flutter iOS et Web de gestion de clients, conçue pour les démonstrations Appium et Robot Framework. La V1 propose un formulaire de création et de modification, une liste de clients et une suppression après glissement et confirmation. Les données résident en mémoire et sont réinitialisées au démarrage d’un nouveau processus.
+Application Flutter iOS et Web de gestion de clients, conçue pour les démonstrations Appium et Robot Framework. La version courante est `1.0.0+2`. L’automatisation se trouve dans le dépôt [`demo-automation`](https://github.com/UnqualifiableDemo/demo-automation). La V1 propose un formulaire de création et de modification, une liste de clients et une suppression après glissement et confirmation. Les données résident en mémoire et sont réinitialisées au démarrage d’un nouveau processus.
 
 ## Développement
 
@@ -21,5 +21,6 @@ La cible iOS utilise l’identifiant de bundle `fr.unqualifiable.demoMobile`. La
 - [Architecture](docs/architecture.md)
 - [Design system de référence](docs/design-system.md)
 - [Adaptations mobiles](docs/mobile-design-adaptations.md)
-- [Contrat d’accessibilité](docs/accessibility-contract.md)
+- [Contrat d’accessibilité iOS](docs/accessibility-contract.md)
+- [Qualification sur iPhone physique](docs/qualification-ios-v1.md)
 - [Bilan de développement](docs/development-v1.md)
