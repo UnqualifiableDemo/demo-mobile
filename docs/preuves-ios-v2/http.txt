@@ -1,0 +1,8 @@
+2026-12-16T22:12:44+00:00 Dart GET /clients 200
+2026-12-16T22:12:58+00:00 autre GET /clients 200
+2026-12-16T22:12:58+00:00 autre POST /clients 201
+2026-12-16T22:13:07+00:00 Dart GET /clients 200
+2026-12-16T22:13:09+00:00 autre GET /clients/{id} 200
+2026-12-16T22:15:43+00:00 Dart GET /clients 200
+2026-12-16T22:16:11+00:00 Dart GET /clients 200
+2026-12-16T22:17:40+00:00 autre GET /clients 200

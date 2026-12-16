@@ -1,0 +1,4 @@
+["GET", "", 200, []]
+["GET", "", 200, []]
+["POST", "", 201, {"civility": "female", "lastname": "Martin", "firstname": "Ada", "email": "ios-v2-ada@example.org", "phone": "0123456789", "city": "Paris", "customerType": "individual", "emailNotifications": true, "smsNotifications": false, "id": "d4e685ce-9e1c-4905-a263-7deb952c7ef4"}]
+["GET", "d4e685ce-9e1c-4905-a263-7deb952c7ef4", 200, {"civility": "female", "lastname": "Martin", "firstname": "Ada", "email": "ios-v2-ada@example.org", "phone": "0123456789", "city": "Paris", "customerType": "individual", "emailNotifications": true, "smsNotifications": false, "id": "d4e685ce-9e1c-4905-a263-7deb952c7ef4"}]
