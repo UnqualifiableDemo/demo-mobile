@@ -27,11 +27,19 @@ class _ClientsScreenState extends State<ClientsScreen> {
     _openSide = side;
   });
 
-  void _refresh() {
+  bool _deleting = false;
+
+  Future<void> _refresh() async {
     final clients = widget.repository.findAll();
     setState(() {
       _clients = clients;
+      _openCard = null;
     });
+    try {
+      await clients;
+    } catch (_) {
+      // FutureBuilder affiche l’erreur, y compris pendant une actualisation.
+    }
   }
 
   Future<void> _openForm([Client? current]) async {
@@ -50,6 +58,7 @@ class _ClientsScreenState extends State<ClientsScreen> {
   }
 
   Future<void> _delete(Client client) async {
+    if (_deleting) return;
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (context) => identified(
@@ -79,18 +88,37 @@ class _ClientsScreenState extends State<ClientsScreen> {
         ),
       ),
     );
-    if (!mounted || confirmed != true) return;
+    if (!mounted || confirmed != true || _deleting) return;
 
+    setState(() {
+      _deleting = true;
+      _deleteMessage = null;
+    });
     try {
       await widget.repository.delete(client.id);
       if (!mounted) return;
       _slide('', 0);
-      _refresh();
+      await _refresh();
+      if (!mounted) return;
       setState(
         () => _deleteMessage = '${client.fullName} a été supprimé de la liste.',
       );
-    } catch (_) {
-      if (mounted) _notice(const Text('Impossible de supprimer le client.'));
+    } catch (error) {
+      if (!mounted) return;
+      final failure = error is ClientFailure ? error : ClientFailure.response;
+      _notice(
+        identified(
+          failure.identifier,
+          Text(
+            failure.uncertain
+                ? '${failure.message} Suppression à vérifier dans la liste.'
+                : failure.message,
+          ),
+        ),
+      );
+      await _refresh();
+    } finally {
+      if (mounted) setState(() => _deleting = false);
     }
   }
 
@@ -113,6 +141,11 @@ class _ClientsScreenState extends State<ClientsScreen> {
                 future: _clients,
                 builder: (context, snapshot) {
                   final clients = snapshot.data;
+                  final failure = snapshot.error is ClientFailure
+                      ? snapshot.error as ClientFailure
+                      : ClientFailure.response;
+                  final waiting =
+                      snapshot.connectionState == ConnectionState.waiting;
                   return Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
@@ -123,18 +156,39 @@ class _ClientsScreenState extends State<ClientsScreen> {
                           child: identifiedControl(
                             'new_client_button',
                             FilledButton(
-                              onPressed: _openForm,
+                              onPressed: _deleting ? null : _openForm,
                               child: const Text('NOUVEAU CLIENT'),
                             ),
                           ),
                         ),
                       ),
-                      if (snapshot.hasError)
+                      if (_deleting)
+                        identified(
+                          'client_deleting',
+                          const LinearProgressIndicator(),
+                        ),
+                      if (waiting && clients == null)
+                        identified(
+                          'clients_loading',
+                          const Center(child: CircularProgressIndicator()),
+                        )
+                      else if (snapshot.hasError)
                         Padding(
                           padding: const EdgeInsets.all(Spacing.gutter),
-                          child: TextButton(
-                            onPressed: _refresh,
-                            child: const Text('RÉESSAYER LE CHARGEMENT'),
+                          child: Column(
+                            children: [
+                              identified(
+                                failure.identifier,
+                                Text(failure.message),
+                              ),
+                              identifiedControl(
+                                'retry_clients_button',
+                                TextButton(
+                                  onPressed: _refresh,
+                                  child: const Text('RÉESSAYER LE CHARGEMENT'),
+                                ),
+                              ),
+                            ],
                           ),
                         )
                       else if (clients != null) ...[
@@ -172,30 +226,44 @@ class _ClientsScreenState extends State<ClientsScreen> {
                         Expanded(
                           child: identified(
                             'clients_list',
-                            ListView.builder(
-                              itemCount: clients.isEmpty ? 1 : clients.length,
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: Spacing.gutter,
+                            AbsorbPointer(
+                              absorbing: _deleting || waiting,
+                              child: RefreshIndicator(
+                                onRefresh: () async {
+                                  setState(() => _deleteMessage = null);
+                                  await _refresh();
+                                },
+                                child: ListView.builder(
+                                  physics:
+                                      const AlwaysScrollableScrollPhysics(),
+                                  itemCount: clients.isEmpty
+                                      ? 1
+                                      : clients.length,
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: Spacing.gutter,
+                                  ),
+                                  itemBuilder: (context, index) {
+                                    if (clients.isEmpty) {
+                                      return identified(
+                                        'empty_clients_message',
+                                        const Text('Aucun client enregistré'),
+                                      );
+                                    }
+                                    final client = clients[index];
+                                    return ClientCard(
+                                      key: ValueKey(client.id),
+                                      client: client,
+                                      openSide: _openCard == client.id
+                                          ? _openSide
+                                          : 0,
+                                      onSlide: (side) =>
+                                          _slide(client.id, side),
+                                      onEdit: () => _openForm(client),
+                                      onDelete: () => _delete(client),
+                                    );
+                                  },
+                                ),
                               ),
-                              itemBuilder: (context, index) {
-                                if (clients.isEmpty) {
-                                  return identified(
-                                    'empty_clients_message',
-                                    const Text('Aucun client enregistré'),
-                                  );
-                                }
-                                final client = clients[index];
-                                return ClientCard(
-                                  key: ValueKey(client.id),
-                                  client: client,
-                                  openSide: _openCard == client.id
-                                      ? _openSide
-                                      : 0,
-                                  onSlide: (side) => _slide(client.id, side),
-                                  onEdit: () => _openForm(client),
-                                  onDelete: () => _delete(client),
-                                );
-                              },
                             ),
                           ),
                         ),

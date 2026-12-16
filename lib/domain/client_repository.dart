@@ -50,3 +50,25 @@ class ClientValidation {
     }
   }
 }
+
+enum ClientFailure implements Exception {
+  configuration(
+    'configuration_error',
+    'API_BASE_URL absente ou invalide. Vérifiez la configuration de la compilation.',
+  ),
+  network('network_error', 'Connexion au serveur impossible.'),
+  timeout('timeout_error', 'Le délai de réponse est dépassé.'),
+  server('server_error', 'Le serveur a rencontré une erreur.'),
+  invalid('validation_error', 'Vérifiez les données saisies.'),
+  missing(
+    'client_not_found',
+    'Ce client n’est plus disponible. Revenez à la liste pour l’actualiser.',
+  ),
+  response('server_error', 'Réponse du serveur inattendue.');
+
+  const ClientFailure(this.identifier, this.message);
+  final String identifier;
+  final String message;
+  bool get uncertain =>
+      this == network || this == timeout || this == response || this == server;
+}

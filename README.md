@@ -1,19 +1,19 @@
 # Unqualifiable Demo
 
-Application Flutter iOS et Web de gestion de clients, conçue pour les démonstrations Appium et Robot Framework. La version courante est `1.0.0+2`. L’automatisation se trouve dans le dépôt [`demo-automation`](https://github.com/UnqualifiableDemo/demo-automation). La V1 propose un formulaire de création et de modification, une liste de clients et une suppression après glissement et confirmation. Les données résident en mémoire et sont réinitialisées au démarrage d’un nouveau processus.
+La V2 mobile gère les clients via demo-api. Le serveur conserve les données
+en mémoire tant que son processus reste actif. Tirer la liste vers le bas
+pour voir les modifications faites par un autre consommateur.
+
+- [Configuration et compilation](docs/api-configuration.md)
+- [Rapport d’intégration](docs/integration-api-v2.md)
+- [Qualification iOS V2](docs/qualification-ios-v2.md)
 
 ## Développement
 
-Utiliser Flutter **3.50.1**, Dart **3.14.0** et la branche `develop`.
-
-```sh
-flutter pub get
-flutter run -d chrome
-flutter analyze
-flutter test
-flutter build web
-flutter build ios --release --no-codesign
-```
+Flutter 3.50.1 et Dart 3.14.0 sur develop. Depuis la racine, exécuter
+`flutter pub get --enforce-lockfile`, `flutter analyze` et `flutter test`.
+L’exécution requiert API_BASE_URL à la compilation. Utiliser uniquement
+des données fictives sur un réseau isolé.
 
 La cible iOS utilise l’identifiant de bundle `fr.unqualifiable.demoMobile`. La signature est configurée localement pour le canal de distribution choisi. Les identifiants d’accessibilité sont l’interface des tests externes. L’application iOS doit être signée avant installation sur un appareil physique.
 

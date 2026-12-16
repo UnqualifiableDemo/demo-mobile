@@ -127,3 +127,27 @@ Instantanés XML des états capturés. « — » indique un attribut vide ou abs
 | `customer_type_error` | Other | Le type de client est obligatoire. | — | true | false | — |
 
 </details>
+
+## V2 — États réseau
+
+Les identifiants V1 restent en place. Le suffixe des cinq identifiants
+dynamiques contient l’UUID intégral retourné par le serveur, tirets compris.
+Ne pas rechercher un compteur numérique. Le geste d’actualisation cible
+clients_list, y compris si empty_clients_message est présent.
+
+| Identifiant | État attendu dans Flutter |
+|---|---|
+| clients_loading | Chargement sans liste disponible |
+| client_saving | Création, modification ou vérification en cours |
+| client_deleting | Suppression et lecture de contrôle |
+| network_error, timeout_error | Connexion impossible ou délai dépassé |
+| server_error | Réponse inattendue ou erreur serveur |
+| configuration_error | Origine API invalide |
+| retry_clients_button | Nouvelle consultation |
+| email_error | Validation locale ou conflit distant sur l’adresse |
+| validation_error, client_not_found | Rejet métier ou client absent |
+| verification_result | Résultat de la relecture après écriture incertaine |
+
+Le bouton save_client_button conserve son identifiant lorsque son libellé
+devient VÉRIFIER. Voir la [qualification physique V2](qualification-ios-v2.md)
+pour distinguer les observations XCUITest des tests de widgets.
