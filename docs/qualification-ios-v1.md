@@ -1,5 +1,7 @@
 # Qualification iOS V1
 
+> Note de publication V2. Le dépôt demo-automation est privé. Son accès est facultatif pour utiliser cette application. Les constats ci-dessous datent des essais d’origine.
+
 ## Déploiement et contrôles développeur
 
 | Contrôle | Résultat |

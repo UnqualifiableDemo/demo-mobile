@@ -15,12 +15,7 @@ correspondent aux commits locaux, sans commit en avance à l’audit.
   version de schéma, un lancement Release et le réglage de validation Metal.
   Ces fichiers restent hors du commit. Les compilations ont utilisé des
   copies isolées et la signature fournie à Xcode en ligne de commande.
-- demo-automation, 695fa2e. Modifications existantes de
-  resources/mobile/clients.resource (gestes et suppression),
-  variables/mobile/configuration.resource (configuration locale de l’appareil
-  et Appium) et variables/mobile/locators.resource (dialogue). Fichiers
-  non suivis docs/release-v1.md et tests/mobile/suppression_client.robot.
-  Aucune modification apportée.
+- Les travaux locaux du dépôt privé demo-automation ont été préservés.
 - demo-api, 0826061, dépôt local propre sans distant. Aucun changement de contrat.
 - Les tags GitHub v1.0.0 concordent avec les références locales. Les copies
   DEMO-v1 sont propres et détachées sur 3d1d29f et 9b5cb85. SDK et cache
@@ -90,15 +85,11 @@ d’Uvicorn. L’API n’a pas été modifiée. Les profils sont temporaires, la
 configuration réseau est figée à la compilation et HTTP reste limité
 au réseau isolé. Le bundle reste identique et passe à 2.0.0+4. Les 23 tests et l’analyse ont été rejoués avec succès après ce changement. La cible Web n’a pas été qualifiée.
 
-## Préparation de l’automatisation
+## Vérification indépendante
 
-Après validation, prévoir RequestsLibrary dans demo-automation, une origine
-externalisée et une session HTTP commune. MOB-01 devra partir d’une adresse
-unique et comparer le compteur à son état initial. API-01 pourra enchaîner
-le CRUD, les statuts, Location et les codes d’erreur. HYB-01 pourra créer
-par API, actualiser sur mobile, modifier puis contrôler par GET. Conserver
-les UUID dès le 201, nettoyer uniquement ces UUID par DELETE en fin de test
-et vérifier le 404. La fermeture mobile ne vide plus les données du serveur.
+Le dépôt privé demo-automation est facultatif. Pour vérifier manuellement l’intégration,
+créer une fiche fictive depuis Flutter puis consulter la même adresse dans Swagger
+sur le serveur utilisé par l’iPhone. Supprimer uniquement cette fiche après le contrôle.
 
 ## Livraison locale
 
@@ -141,6 +132,9 @@ confidentialité ni l’intégrité des échanges. Limiter l’usage à des donn
 fictives, un réseau de confiance isolé et à la durée de la démonstration.
 
 ## Préparation GitHub
+
+> Note de publication V2. Cette section décrit l’état initial du projet. Pour utiliser le serveur, suivre le [guide iOS](api-configuration.md).
+
 
 Contrôle local de demo-api par git fsck, vérification des 29 fichiers
 suivis et recherche ciblée de chemins personnels, adresses privées et clés
