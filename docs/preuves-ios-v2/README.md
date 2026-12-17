@@ -1,5 +1,7 @@
 # Qualification finale — 17 décembre 2026
 
+> Les noms et courriels fictifs ont été harmonisés après les essais. Les captures originales conservent les anciennes valeurs. Les traces textuelles adaptées ne constituent pas une nouvelle exécution.
+
 Les captures PNG du dossier build4 ont été obtenues via WebDriverAgent
 sur iPhone 14 Pro. Les preuves relient [écrans et actions](../qualification-ios-v2.md),
 [extraits de l’arbre XCUITest](build4/xcuitest.json), [traces serveur UTC](build4/http.txt),

@@ -4,9 +4,9 @@ import 'package:demo_mobile/domain/client_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 ClientDetails details({
-  String email = '  Ada@exemple.fr  ',
-  String lastname = '  Martin  ',
-  String firstname = '  Ada  ',
+  String email = '  Anne@exemple.fr  ',
+  String lastname = '  Aumaly  ',
+  String firstname = '  Anne  ',
 }) => ClientDetails(
   civility: Civility.female,
   lastname: lastname,
@@ -25,23 +25,23 @@ void main() {
     () async {
       final repository = InMemoryClientRepository();
       expect(await repository.findAll(), isEmpty);
-      final ada = await repository.create(details());
-      expect(ada.fullName, 'Ada Martin');
-      expect(ada.email, 'Ada@exemple.fr');
-      expect(ada.city, 'Paris');
-      expect(ada.phone, isNull);
-      expect(ada.emailNotifications, isTrue);
-      expect(ada.smsNotifications, isFalse);
+      final anne = await repository.create(details());
+      expect(anne.fullName, 'Anne Aumaly');
+      expect(anne.email, 'Anne@exemple.fr');
+      expect(anne.city, 'Paris');
+      expect(anne.phone, isNull);
+      expect(anne.emailNotifications, isTrue);
+      expect(anne.smsNotifications, isFalse);
       final updated = await repository.update(
-        ada.id,
+        anne.id,
         details(firstname: 'Lou'),
       );
-      expect(updated.id, ada.id);
-      expect((await repository.findById(ada.id))?.fullName, 'Lou Martin');
+      expect(updated.id, anne.id);
+      expect((await repository.findById(anne.id))?.fullName, 'Lou Aumaly');
       expect(await repository.findAll(), hasLength(1));
-      await repository.delete(ada.id);
-      expect(await repository.findById(ada.id), isNull);
-      expect((await repository.create(details())).id, isNot(ada.id));
+      await repository.delete(anne.id);
+      expect(await repository.findById(anne.id), isNull);
+      expect((await repository.create(details())).id, isNot(anne.id));
       expect(await InMemoryClientRepository().findAll(), isEmpty);
     },
   );
@@ -55,8 +55,8 @@ void main() {
         details(firstname: ' '),
         details(email: ' '),
         details(email: 'incorrect'),
-        details(email: 'ada.@exemple.fr'),
-        details(email: 'ada@exemple..fr'),
+        details(email: 'anne.@exemple.fr'),
+        details(email: 'anne@exemple..fr'),
       ];
       for (final invalid in args) {
         await expectLater(
@@ -65,9 +65,9 @@ void main() {
         );
       }
       expect(await repository.findAll(), isEmpty);
-      final ada = await repository.create(details());
+      final anne = await repository.create(details());
       final lou = await repository.create(details(email: 'lou@exemple.fr'));
-      final duplicate = details(email: '  ADA@exemple.FR  ');
+      final duplicate = details(email: '  ANNE@exemple.FR  ');
       await expectLater(
         repository.create(duplicate),
         throwsA(isA<ClientValidationException>()),
@@ -77,7 +77,7 @@ void main() {
         throwsA(isA<ClientValidationException>()),
       );
       expect(await repository.findById(lou.id), same(lou));
-      expect(await repository.findById(ada.id), same(ada));
+      expect(await repository.findById(anne.id), same(anne));
     },
   );
 }

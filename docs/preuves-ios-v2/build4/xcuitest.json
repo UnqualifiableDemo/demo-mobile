@@ -84,15 +84,15 @@
     },
     {
       "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Mme. Ada Martin",
-      "value": "Mme. Ada Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Modifier Ada Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -100,8 +100,8 @@
     },
     {
       "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "ios-v2-ada@example.org",
-      "value": "ios-v2-ada@example.org",
+      "label": "ios-v2-anne@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -219,7 +219,7 @@
     {
       "name": "email_input",
       "label": "Adresse e-mail",
-      "value": "IOS-V2-ADA@example.org",
+      "value": "IOS-V2-ANNE@example.org",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -334,7 +334,7 @@
     },
     {
       "name": "success_message",
-      "label": "Camille Martin a été supprimé de la liste.",
+      "label": "Anne Aumaly a été supprimé de la liste.",
       "value": null,
       "type": "XCUIElementTypeOther",
       "visible": "true",
@@ -358,15 +358,15 @@
     },
     {
       "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Mme. Ada Martin",
-      "value": "Mme. Ada Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Modifier Ada Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -374,8 +374,8 @@
     },
     {
       "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "ios-v2-ada@example.org",
-      "value": "ios-v2-ada@example.org",
+      "label": "ios-v2-anne@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -432,23 +432,23 @@
     },
     {
       "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Mme. Camille Martin",
-      "value": "Mme. Camille Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "camille.ios@example.org",
-      "value": "camille.ios@example.org",
+      "label": "anne.ios@example.org",
+      "value": "anne.ios@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Modifier Camille Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -472,15 +472,15 @@
     },
     {
       "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Mme. Ada Martin",
-      "value": "Mme. Ada Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Modifier Ada Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -488,8 +488,8 @@
     },
     {
       "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "ios-v2-ada@example.org",
-      "value": "ios-v2-ada@example.org",
+      "label": "ios-v2-anne@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -549,7 +549,7 @@
     {
       "name": "lastname_input",
       "label": "Nom",
-      "value": "Martin",
+      "value": "Aumaly",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -557,7 +557,7 @@
     {
       "name": "firstname_input",
       "label": "Prénom",
-      "value": "Camille",
+      "value": "Anne",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -565,7 +565,7 @@
     {
       "name": "email_input",
       "label": "Adresse e-mail",
-      "value": "camille.ios@example.org",
+      "value": "anne.ios@example.org",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -785,7 +785,7 @@
     {
       "name": "lastname_input",
       "label": "Nom",
-      "value": "Martin",
+      "value": "Aumaly",
       "type": "XCUIElementTypeTextField",
       "visible": "false",
       "enabled": "true"
@@ -793,7 +793,7 @@
     {
       "name": "firstname_input",
       "label": "Prénom",
-      "value": "Camille",
+      "value": "Anne",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -801,7 +801,7 @@
     {
       "name": "email_input",
       "label": "Adresse e-mail",
-      "value": "camille.ios@example.org",
+      "value": "anne.ios@example.org",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1012,15 +1012,15 @@
     },
     {
       "name": "client_name_ffa76f7c-8c0d-40d2-9807-5890521a102c",
-      "label": "Mme. Ada Martin",
-      "value": "Mme. Ada Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_ffa76f7c-8c0d-40d2-9807-5890521a102c",
-      "label": "Modifier Ada Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -1028,8 +1028,8 @@
     },
     {
       "name": "client_email_ffa76f7c-8c0d-40d2-9807-5890521a102c",
-      "label": "ios-v2-ada@example.org",
-      "value": "ios-v2-ada@example.org",
+      "label": "ios-v2-anne@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -1120,15 +1120,15 @@
     },
     {
       "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Mme. Camille Martin",
-      "value": "Mme. Camille Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Modifier Camille Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -1136,8 +1136,8 @@
     },
     {
       "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "camille.ios@example.org",
-      "value": "camille.ios@example.org",
+      "label": "anne.ios@example.org",
+      "value": "anne.ios@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -1160,15 +1160,15 @@
     },
     {
       "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Mme. Ada Martin",
-      "value": "Mme. Ada Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Modifier Ada Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -1176,8 +1176,8 @@
     },
     {
       "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "ios-v2-ada@example.org",
-      "value": "ios-v2-ada@example.org",
+      "label": "ios-v2-anne@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -1237,7 +1237,7 @@
     {
       "name": "lastname_input",
       "label": "Nom",
-      "value": "Martin",
+      "value": "Aumaly",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1245,7 +1245,7 @@
     {
       "name": "firstname_input",
       "label": "Prénom",
-      "value": "Ada",
+      "value": "Anne",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1253,7 +1253,7 @@
     {
       "name": "email_input",
       "label": "Adresse e-mail",
-      "value": "ios-v2-ada@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1427,7 +1427,7 @@
     {
       "name": "lastname_input",
       "label": "Nom",
-      "value": "Martin",
+      "value": "Aumaly",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1435,7 +1435,7 @@
     {
       "name": "firstname_input",
       "label": "Prénom",
-      "value": "Ada",
+      "value": "Anne",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1443,7 +1443,7 @@
     {
       "name": "email_input",
       "label": "Adresse e-mail",
-      "value": "ios-v2-ada@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1598,15 +1598,15 @@
     },
     {
       "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Mme. Ada Martin",
-      "value": "Mme. Ada Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Modifier Ada Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -1614,8 +1614,8 @@
     },
     {
       "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "ios-v2-ada@example.org",
-      "value": "ios-v2-ada@example.org",
+      "label": "ios-v2-anne@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -1714,16 +1714,16 @@
     },
     {
       "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Mme. Camille Martin",
-      "value": "Mme. Camille Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "camille.ios@example.org",
-      "value": "camille.ios@example.org",
+      "label": "anne.ios@example.org",
+      "value": "anne.ios@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -1738,15 +1738,15 @@
     },
     {
       "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Mme. Ada Martin",
-      "value": "Mme. Ada Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Modifier Ada Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -1754,8 +1754,8 @@
     },
     {
       "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "ios-v2-ada@example.org",
-      "value": "ios-v2-ada@example.org",
+      "label": "ios-v2-anne@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -1789,7 +1789,7 @@
     {
       "name": "lastname_input",
       "label": "Nom",
-      "value": "Martin",
+      "value": "Aumaly",
       "type": "XCUIElementTypeTextField",
       "visible": "false",
       "enabled": "true"
@@ -1797,7 +1797,7 @@
     {
       "name": "firstname_input",
       "label": "Prénom",
-      "value": "Camille",
+      "value": "Anne",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1805,7 +1805,7 @@
     {
       "name": "email_input",
       "label": "Adresse e-mail",
-      "value": "camille.ios@example.org",
+      "value": "anne.ios@example.org",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -1952,15 +1952,15 @@
     },
     {
       "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Mme. Camille Martin",
-      "value": "Mme. Camille Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Modifier Camille Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -1968,8 +1968,8 @@
     },
     {
       "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "camille.ios@example.org",
-      "value": "camille.ios@example.org",
+      "label": "anne.ios@example.org",
+      "value": "anne.ios@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -2052,15 +2052,15 @@
     },
     {
       "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Mme. Camille Martin",
-      "value": "Mme. Camille Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "Modifier Camille Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -2068,8 +2068,8 @@
     },
     {
       "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
-      "label": "camille.ios@example.org",
-      "value": "camille.ios@example.org",
+      "label": "anne.ios@example.org",
+      "value": "anne.ios@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -2084,15 +2084,15 @@
     },
     {
       "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Mme. Ada Martin",
-      "value": "Mme. Ada Martin",
+      "label": "Mme. Anne Aumaly",
+      "value": "Mme. Anne Aumaly",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
     },
     {
       "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "Modifier Ada Martin",
+      "label": "Modifier Anne Aumaly",
       "value": null,
       "type": "XCUIElementTypeButton",
       "visible": "true",
@@ -2100,8 +2100,8 @@
     },
     {
       "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
-      "label": "ios-v2-ada@example.org",
-      "value": "ios-v2-ada@example.org",
+      "label": "ios-v2-anne@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeStaticText",
       "visible": "true",
       "enabled": "true"
@@ -2135,7 +2135,7 @@
     {
       "name": "lastname_input",
       "label": "Nom",
-      "value": "Martin",
+      "value": "Aumaly",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -2143,7 +2143,7 @@
     {
       "name": "firstname_input",
       "label": "Prénom",
-      "value": "Ada",
+      "value": "Anne",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -2151,7 +2151,7 @@
     {
       "name": "email_input",
       "label": "Adresse e-mail",
-      "value": "ios-v2-ada@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -2267,7 +2267,7 @@
     {
       "name": "lastname_input",
       "label": "Nom",
-      "value": "Martin",
+      "value": "Aumaly",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -2275,7 +2275,7 @@
     {
       "name": "firstname_input",
       "label": "Prénom",
-      "value": "Ada",
+      "value": "Anne",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"
@@ -2283,7 +2283,7 @@
     {
       "name": "email_input",
       "label": "Adresse e-mail",
-      "value": "ios-v2-ada@example.org",
+      "value": "ios-v2-anne@example.org",
       "type": "XCUIElementTypeTextField",
       "visible": "true",
       "enabled": "true"

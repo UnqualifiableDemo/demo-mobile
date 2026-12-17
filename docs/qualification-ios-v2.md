@@ -1,5 +1,7 @@
 # Qualification physique iOS V2 — 17 décembre 2026
 
+> Les noms et courriels fictifs ont été harmonisés après les essais. Les captures originales conservent les anciennes valeurs. Les traces textuelles adaptées ne constituent pas une nouvelle exécution.
+
 **GO technique pour l’automatisation V2, après validation du rapport.**
 Les huit parcours ont été exécutés sur iPhone 14 Pro, iOS 27.2.1, avec
 la build Release signée 2.0.0+4. Aucun scénario Robot Framework lancé.
@@ -32,7 +34,7 @@ sont séparées des essais préliminaires.
 ## 1. Création Flutter — réussi
 
 - **Préconditions et actions.** Liste vide. Contrôle du formulaire vide,
-  puis saisie de Camille Martin, Mme., camille.ios@example.org, 0612345678,
+  puis saisie d’Anne Aumaly, Mme., anne.ios@example.org, 0612345678,
   Paris, professionnel, e-mail activé et SMS désactivé. Double appui sur
   Enregistrer pendant que le serveur était brièvement suspendu.
 - **Attendu.** Un seul POST, confirmation après le 201, compteur à un,
@@ -48,13 +50,13 @@ sont séparées des essais préliminaires.
 
 ## 2. Création API et actualisation — réussi
 
-- **Préconditions et actions.** Camille déjà affichée, POST d’Ada Martin
+- **Préconditions et actions.** Anne déjà affichée, POST d’Anne Aumaly
   via HTTP puis geste vers le bas. Après réinitialisation du serveur,
   nouvelle création depuis une liste vide et même geste.
 - **Attendu.** Carte ajoutée, ordre serveur, zéro initial conservé et
   compteur incrémenté dans les deux cas.
 - **Observé.** POST 201, puis GET Dart 200. Deux fiches dans l’ordre
-  Camille puis Ada, UUID 801ca51b-b137-4bfc-8b0d-5b9531088026 pour Ada.
+  Anne (Flutter) puis Anne (API), UUID 801ca51b-b137-4bfc-8b0d-5b9531088026 pour Anne.
   Après réinitialisation, passage de zéro à un, UUID distinct.
   [Liste peuplée](preuves-ios-v2/build4/two.png) et
   [départ à vide](preuves-ios-v2/build4/fromEmpty.png).
@@ -63,7 +65,7 @@ sont séparées des essais préliminaires.
 ## 3. Modification Flutter — réussi
 
 - **Préconditions et actions.** Deux clients. Lecture individuelle de
-  Camille, appui sur le crayon, remplacement de Paris par Lyon et validation.
+  Anne, appui sur le crayon, remplacement de Paris par Lyon et validation.
 - **Attendu.** PUT 200, confirmation et UUID conservé.
 - **Observé.** « Client modifié ». Les deux GET encadrant le PUT montrent
   que seule city a changé. [Confirmation](preuves-ios-v2/build4/updated.png).
@@ -76,7 +78,7 @@ sont séparées des essais préliminaires.
 
 - **Préconditions et actions.** Deux fiches. Glissement vers la droite,
   annulation, GET de contrôle, glissement vers la gauche, confirmation.
-- **Attendu.** Annulation sans effet, puis DELETE 204, retrait de Camille,
+- **Attendu.** Annulation sans effet, puis DELETE 204, retrait d’Anne,
   compteur à un et GET individuel 404.
 - **Observé.** Deux fiches après annulation. Action delete_client suivie
   du même UUID dans les deux sens. client_deleting visible pendant l’attente.
@@ -88,8 +90,8 @@ sont séparées des essais préliminaires.
 
 ## 5. Unicité — réussi
 
-- **Préconditions et actions.** Ada créée par API. Tentative de création
-  d’Alex Test avec IOS-V2-ADA@example.org au lieu de ios-v2-ada@example.org.
+- **Préconditions et actions.** Anne créée par API. Tentative de création
+  d’Alex Test avec IOS-V2-ANNE@example.org au lieu de ios-v2-anne@example.org.
 - **Attendu.** Conflit, saisie intacte et aucun doublon.
 - **Observé.** POST 409. « Cette adresse e-mail est déjà utilisée. »
   sous le champ. Nom, prénom et adresse conservés. GET de la collection
@@ -98,7 +100,7 @@ sont séparées des essais préliminaires.
 
 ## 6. Durée de vie des données — réussi
 
-- **Préconditions et actions.** Ada seule. Arrêt complet de Flutter via
+- **Préconditions et actions.** Anne seule. Arrêt complet de Flutter via
   WebDriverAgent, état processus 1, relance, puis arrêt et redémarrage
   du serveur seul, sans DELETE. Actualisation par geste.
 - **Attendu.** Même client après relance mobile, aucun après relance API.

@@ -74,12 +74,12 @@ void main() {
       tester.getSemantics(radio).getSemanticsData().flagsCollection.isChecked,
       CheckedState.isTrue,
     );
-    await tester.enterText(input('lastname_input'), ' Martin ');
-    await tester.enterText(input('firstname_input'), ' Ada ');
+    await tester.enterText(input('lastname_input'), ' Aumaly ');
+    await tester.enterText(input('firstname_input'), ' Anne ');
     await tester.enterText(input('email_input'), 'invalide');
     await tap(tester, id('save_client_button'));
     expect(find.text('Adresse e-mail invalide.'), findsOneWidget);
-    await tester.enterText(input('email_input'), ' Ada@exemple.fr ');
+    await tester.enterText(input('email_input'), ' Anne@exemple.fr ');
     await tap(tester, id('customer_type_dropdown'));
     for (final type in ['individual', 'professional', 'association']) {
       expect(id('customer_type_$type'), findsOneWidget);
@@ -109,7 +109,7 @@ void main() {
     expect(find.text('Client enregistré'), findsOneWidget);
     expect(id('success_message'), findsOneWidget);
     final client = (await repository.findAll()).single;
-    expect(client.fullName, 'Ada Martin');
+    expect(client.fullName, 'Anne Aumaly');
     expect(client.emailNotifications, isFalse);
     expect(client.smsNotifications, isTrue);
     await tap(tester, id('back_to_clients_button'));
@@ -121,18 +121,18 @@ void main() {
 
   testWidgets('édition préremplie, unicité et annulation', (tester) async {
     final repository = InMemoryClientRepository();
-    final ada = await repository.create(details());
+    final anne = await repository.create(details());
     await repository.create(details(email: 'lou@exemple.fr', firstname: 'Lou'));
     await tester.pumpWidget(DemoApp(repository: repository));
     await tester.pumpAndSettle();
     expect(find.text('2 clients enregistrés'), findsOneWidget);
-    expect(id('client_name_${ada.id}'), findsOneWidget);
-    expect(id('client_email_${ada.id}'), findsOneWidget);
+    expect(id('client_name_${anne.id}'), findsOneWidget);
+    expect(id('client_email_${anne.id}'), findsOneWidget);
     expect(find.text('Paris'), findsWidgets);
-    final edit = id('edit_client_${ada.id}');
+    final edit = id('edit_client_${anne.id}');
     await tap(tester, edit);
     expect(find.text('Modifier le client'), findsOneWidget);
-    expect(find.text('Ada@exemple.fr'), findsOneWidget);
+    expect(find.text('Anne@exemple.fr'), findsOneWidget);
     await tester.enterText(input('email_input'), ' LOU@exemple.fr ');
     await tap(tester, id('save_client_button'));
     expect(
@@ -140,14 +140,14 @@ void main() {
       findsOneWidget,
     );
     await tap(tester, id('cancel_button'));
-    expect(await repository.findById(ada.id), same(ada));
+    expect(await repository.findById(anne.id), same(anne));
     await tap(tester, edit);
     await tester.enterText(input('firstname_input'), 'Alice');
     await tap(tester, id('save_client_button'));
     expect(find.text('Client modifié'), findsOneWidget);
     await tap(tester, id('back_to_clients_button'));
-    expect(find.text('Mme. Alice Martin'), findsOneWidget);
-    expect((await repository.findById(ada.id))?.firstname, 'Alice');
+    expect(find.text('Mme. Alice Aumaly'), findsOneWidget);
+    expect((await repository.findById(anne.id))?.firstname, 'Alice');
     expect(await repository.findAll(), hasLength(2));
   });
 
@@ -155,12 +155,12 @@ void main() {
     tester,
   ) async {
     final repository = InMemoryClientRepository();
-    final ada = await repository.create(details());
+    final anne = await repository.create(details());
     final lou = await repository.create(details(email: 'lou@exemple.fr'));
     await tester.pumpWidget(DemoApp(repository: repository));
     await tester.pumpAndSettle();
-    final card = id('client_card_${ada.id}');
-    final delete = id('delete_client_${ada.id}');
+    final card = id('client_card_${anne.id}');
+    final delete = id('delete_client_${anne.id}');
 
     await tester.drag(card, const Offset(-150, 0));
     await tester.pumpAndSettle();

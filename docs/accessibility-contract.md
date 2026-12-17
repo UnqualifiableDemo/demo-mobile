@@ -1,5 +1,7 @@
 # Contrat d’accessibilité V1
 
+> Les noms et courriels fictifs ont été harmonisés après les essais. Les captures originales conservent les anciennes valeurs. Les traces textuelles adaptées ne constituent pas une nouvelle exécution.
+
 Les identifiants sont émis via `Semantics.identifier`. Ils sont indépendants du texte français. Les cartes et les écrans conservent les nœuds de leurs enfants. Dans les identifiants dynamiques, `<id>` correspond à l’identifiant du client, conservé après modification.
 
 | Emplacement | Identifiants |
@@ -50,7 +52,7 @@ Types relevés sur iPhone 14 Pro avec Appium/XCUITest. Les noms de classe du tab
 | Confirmation | Retour aux clients | FilledButton | Button | `back_to_clients_button` | Accessibility ID | `accessibility_id=back_to_clients_button` | — | visible | Click Element | — |
 | Accueil | Carte client | Semantics + GestureDetector | Other | `client_card_<id>` | XPath | `xpath=//*[@name="client_card_<id>"]` | Accessibility ID | visible, boîte | Get Element Location / Get Element Size / Swipe | Le suffixe reste stable à la modification |
 | Carte | Nom affiché | Text | StaticText | `client_name_<id>` | Accessibility ID | Relevé dans l’arbre | — | value | Get Element Attribute | — |
-| Carte | E-mail affiché | Text | StaticText | `client_email_<id>` | iOS Predicate String | `predicate=name BEGINSWITH "client_email_" AND label == "camille@example.test"` | — | name, label, value | Get Webelements / Get Element Attribute | Clé de recherche à partir de l’e-mail métier |
+| Carte | E-mail affiché | Text | StaticText | `client_email_<id>` | iOS Predicate String | `predicate=name BEGINSWITH "client_email_" AND label == "anne@example.test"` | — | name, label, value | Get Webelements / Get Element Attribute | Clé de recherche à partir de l’e-mail métier |
 | Carte | Crayon | IconButton | Button | `edit_client_<id>` | Accessibility ID | `accessibility_id=edit_client_<id>` | — | label, visible | Click Element | Libellé Modifier suivi du nom complet. Peut sortir du cadre lors d’un glissement. |
 | Carte | Supprimer | FilledButton | Button | `delete_client_<id>` | Accessibility ID | `accessibility_id=delete_client_<id>` | — | visible, enabled | Click Element | Action révélée par un glissement dans les deux sens |
 | Dialogue | Confirmation de suppression | AlertDialog | Other | `delete_confirmation_dialog` | Accessibility ID | Relevé dans l’arbre | — | visible | Expect Element | Contient le message nominatif et les deux actions |
@@ -60,7 +62,7 @@ Types relevés sur iPhone 14 Pro avec Appium/XCUITest. Les noms de classe du tab
 
 ## Lecture de l’arbre et actions
 
-- `name` reprend l’identifiant Flutter pour les nœuds identifiés. `label` porte le texte français. Sur les champs, `value` porte la saisie. Un champ vide a une valeur absente ou vide. Le prédicat `value == "camille@example.test" AND name == "email_input"` a renvoyé le champ e-mail seul après saisie.
+- `name` reprend l’identifiant Flutter pour les nœuds identifiés. `label` porte le texte français. Sur les champs, `value` porte la saisie. Un champ vide a une valeur absente ou vide. Le prédicat `value == "anne@example.test" AND name == "email_input"` a renvoyé le champ e-mail seul après saisie.
 - Les contrôles testés étaient activés. Le booléen `visible` dépend du défilement et des transitions. Les cases e-mail et SMS étaient initialement hors écran dans le formulaire vide. Le menu contextuel et le dialogue ont leur propre sous-arbre. Attendre la présence et la visibilité de la cible après chaque transition.
 - Sur les radios, l’état inactif observé est `selected=false` avec `value` absente. Pour les cases à cocher, lire `value` et comparer à `0` ou `1`.
 - Pour retrouver une carte sans connaître son identifiant interne, rechercher le nœud `client_email_` par e-mail exact, vérifier qu’il est unique avec `Get Webelements`, puis lire `name` et retirer le préfixe. Appliquer le suffixe à `client_card_`, `edit_client_` ou `delete_client_`. Utiliser l’e-mail courant du client et recalculer le suffixe lorsque le processus a redémarré. Les données et les identifiants sont limités à la durée de vie du processus.
@@ -91,9 +93,9 @@ Instantanés XML des états capturés. « — » indique un attribut vide ou abs
 | `client_form` | Other | Nouveau client | — | true | true | — |
 | `civility_male_radio` | Button | M. | —, 1 | true | false, true | — |
 | `civility_female_radio` | Button | Mme. | —, 1 | true | false, true | — |
-| `lastname_input` | TextField | Nom | —, Martin | true | false, true | — |
-| `firstname_input` | TextField | Prénom | —, Camille | true | true | — |
-| `email_input` | TextField | Adresse e-mail | —, camille@example.test | true | true | — |
+| `lastname_input` | TextField | Nom | —, Aumaly | true | false, true | — |
+| `firstname_input` | TextField | Prénom | —, Anne | true | true | — |
+| `email_input` | TextField | Adresse e-mail | —, anne@example.test | true | true | — |
 | `phone_input` | TextField | Téléphone | —, 0612345678 | true | true | — |
 | `city_input` | TextField | Ville | —, Paris | true | true | — |
 | `customer_type_dropdown` | Button | Sélectionner | — | true | false, true | — |
@@ -109,9 +111,9 @@ Instantanés XML des états capturés. « — » indique un attribut vide ou abs
 | `back_to_clients_button` | Button | RETOUR AUX CLIENTS | — | true | false, true | — |
 | `clients_count` | StaticText | 1 client enregistré | 1 client enregistré | true | true | — |
 | `client_card_1` | Other | PROFESSIONNEL / 0612345678 / Paris / Notifications par e-mail : oui / Notifications par SMS : non | — | true | true | — |
-| `client_name_1` | StaticText | Mme. Camille Martin | Mme. Camille Martin | true | true | — |
-| `edit_client_1` | Button | Modifier Camille Martin | — | true | true | — |
-| `client_email_1` | StaticText | camille@example.test | camille@example.test | true | true | — |
+| `client_name_1` | StaticText | Mme. Anne Aumaly | Mme. Anne Aumaly | true | true | — |
+| `edit_client_1` | Button | Modifier Anne Aumaly | — | true | true | — |
+| `client_email_1` | StaticText | anne@example.test | anne@example.test | true | true | — |
 | `client_form` | Other | Modifier le client | — | true | true | — |
 | `success_message` | StaticText | Client modifié | Client modifié | true | false | — |
 | `client_card_1` | Other | PROFESSIONNEL / 0612345678 / Lyon / Notifications par e-mail : oui / Notifications par SMS : non | — | true | true | — |
@@ -119,7 +121,7 @@ Instantanés XML des états capturés. « — » indique un attribut vide ou abs
 | `delete_confirmation_dialog` | Other | — | — | true | true | — |
 | `cancel_delete_button` | Button | ANNULER | — | true | true | — |
 | `confirm_delete_button` | Button | SUPPRIMER | — | true | true | — |
-| `success_message` | Other | Camille Martin a été supprimé de la liste. | — | true | true | — |
+| `success_message` | Other | Anne Aumaly a été supprimé de la liste. | — | true | true | — |
 | `civility_error` | Other | La civilité est obligatoire. | — | true | true | — |
 | `lastname_error` | Other | Le nom est obligatoire. | — | true | true | — |
 | `firstname_error` | Other | Le prénom est obligatoire. | — | true | true | — |
@@ -159,7 +161,7 @@ organisés par état. Les 26 identifiants statiques principaux, cinq erreurs
 V1 et cinq motifs de carte ont été retrouvés. Pour ces derniers, concaténer
 le préfixe et l’UUID v4 complet obtenu depuis l’API, sans supprimer les
 tirets. Par exemple, edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b
-a ouvert l’édition de Camille. Le glissement révèle delete_client_ avec
+a ouvert l’édition d’Anne. Le glissement révèle delete_client_ avec
 le même suffixe, dans les deux sens.
 
 | État du relevé | Observation |
