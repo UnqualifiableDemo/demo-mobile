@@ -1,9 +1,9 @@
-# Intégration Flutter et API REST — 16 décembre 2026
+# Intégration Flutter et API REST — 17 décembre 2026
 
-**NO GO provisoire pour l’automatisation V2.** Le développement et la
-compilation signée sont validés sur le Mac. La V2 2.0.0+3 est installée et communique avec le serveur depuis
-l’iPhone. La validation des gestes, du CRUD complet et de l’arbre XCUITest
-reste incomplète. Voir [le relevé par parcours](qualification-ios-v2.md).
+**GO technique pour l’automatisation V2, sous réserve de validation du jalon.**
+La version 2.0.0+4 signée est installée sur l’iPhone 14 Pro. Les huit
+parcours physiques ont réussi après correction de la piste des indicateurs.
+Voir le [rapport par parcours](qualification-ios-v2.md) et les [preuves](preuves-ios-v2/README.md).
 
 ## État de départ et préservation
 
@@ -80,7 +80,7 @@ l’interface. Voir [les identifiants](accessibility-contract.md).
 | Contrat, erreurs, délais, double envoi, actualisation, gestes et identifiants | 23 tests Flutter réussis, dont 8 tests V1 et 15 nouveaux tests avec HTTP simulé ou conversion JSON |
 | Analyse statique | flutter analyze --no-pub sans anomalie, Flutter 3.50.1 et Dart 3.14.0 |
 | Compilation iOS et retour arrière | Résolution hors ligne verrouillée et deux builds Release signées vérifiées |
-| Installation, réseau depuis Flutter, persistance après relance mobile et XCUITest | Installation et relecture validées, contrôles XCUITest bloqués, voir [qualification iOS](qualification-ios-v2.md) |
+| Installation, réseau depuis Flutter, persistance après relance mobile et XCUITest | Huit parcours réussis, voir [qualification iOS](qualification-ios-v2.md) |
 | Extension d’authentification et préparation des scénarios | Documentées uniquement |
 
 La session Safari du Mac a expiré, donc Swagger a été exercé dans Chrome.
@@ -88,7 +88,7 @@ La socket locale du moteur de tests nécessitait une exécution autorisée.
 Ctrl+C sur le lanceur API a affiché KeyboardInterrupt après l’arrêt effectif
 d’Uvicorn. L’API n’a pas été modifiée. Les profils sont temporaires, la
 configuration réseau est figée à la compilation et HTTP reste limité
-au réseau isolé. Le bundle reste identique et passe à 2.0.0+3. Les 23 tests et l’analyse ont été rejoués avec succès après ce changement. La cible Web n’a pas été qualifiée.
+au réseau isolé. Le bundle reste identique et passe à 2.0.0+4. Les 23 tests et l’analyse ont été rejoués avec succès après ce changement. La cible Web n’a pas été qualifiée.
 
 ## Préparation de l’automatisation
 
@@ -106,14 +106,33 @@ Travail sur develop limité à demo-mobile. Les deux fichiers Xcode locaux
 restent modifiés hors livraison. Aucun push, fusion, publication ou changement
 Robot Framework. Voir [la procédure de configuration](api-configuration.md).
 
-## Qualification de la build 3
+## Qualification de la build 4
 
-Le 16 décembre 2026, devicectl a confirmé Unqualifiable Demo 2.0.0,
-build 3 sur l’iPhone 14 Pro. La [procédure de renouvellement](api-configuration.md)
-couvre les deux versions. La [preuve physique](preuves-ios-v2/README.md)
-documente les relances, les erreurs et la réinitialisation du serveur.
-Le blocage XCTest est extérieur au code Flutter. Aucun changement de
-protection ou de compte Apple n’a été réalisé.
+La build 3 a été installée le 16 décembre. Le 17, après saisie du code
+XCTest sur l’appareil, la piste turquoise des barres de progression a été
+repérée. Elle utilise désormais le gris des séparateurs et le segment actif
+reste or. Deux assertions du test du thème protègent cette correction.
+Après reconstruction et vérification des profils, devicectl a confirmé
+2.0.0+4 sur le téléphone. Les 23 tests et flutter analyze sont passés.
+La [procédure de renouvellement](api-configuration.md) couvre les deux versions.
+
+| Parcours sur la build 4 | Résultat et preuve |
+|---|---|
+| 1 — Création | Réussi. Double appui, un POST 201, dix propriétés contrôlées et [confirmation](preuves-ios-v2/build4/created.png) |
+| 2 — Création externe | Réussi. Geste sur [liste peuplée](preuves-ios-v2/build4/two.png) et [vide](preuves-ios-v2/build4/fromEmpty.png) |
+| 3 — Modification | Réussi. Paris devient Lyon, UUID conservé, [PUT et GET](preuves-ios-v2/build4/http.txt) |
+| 4 — Suppression | Réussi. Deux sens, annulation et confirmation, DELETE 204 puis [GET 404](preuves-ios-v2/build4/api.ndjson) |
+| 5 — Unicité | Réussi. 409 sans doublon et [formulaire conservé](preuves-ios-v2/build4/conflict.png) |
+| 6 — Persistance | Réussi. [Relance mobile](preuves-ios-v2/build4/reopened.png) puis [remise à zéro serveur](preuves-ios-v2/build4/reset.png) |
+| 7 — Reprise | Réussi. Panne, 500 simulé, délai, [vérification sans réécriture](preuves-ios-v2/build4/verified.png) et reprise sans réinstallation |
+| 8 — Accessibilité | Réussi. [45 identifiants et motifs](accessibility-contract.md) dont cinq dynamiques, avec les limites de visibilité documentées |
+
+Les préconditions, actions, attentes, observations, écarts et corrections
+de chaque ligne figurent dans la [matrice détaillée](qualification-ios-v2.md).
+Le dernier client a été supprimé. Serveur de test, relais USB et runner
+ont été arrêtés. Aucun changement de contrat REST. La synchronisation
+est manuelle par geste. En cas de doute après écriture, la présence de la
+fiche ne suffit pas à prouver que toutes les nouvelles valeurs ont été enregistrées.
 
 L’API écoute exclusivement sur l’interface privée prévue pendant les essais.
 Sans authentification, un autre appareil ayant accès au port pourrait

@@ -78,6 +78,10 @@ abstract final class AppTheme {
       surfaceTint: Colors.transparent,
       shadow: Colors.transparent,
     ),
+    progressIndicatorTheme: const ProgressIndicatorThemeData(
+      color: Palette.gold,
+      linearTrackColor: Palette.divider,
+    ),
     scaffoldBackgroundColor: Palette.paper,
     textTheme: const TextTheme(bodyMedium: body, bodyLarge: body),
     splashFactory: NoSplash.splashFactory,

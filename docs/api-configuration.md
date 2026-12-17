@@ -81,12 +81,12 @@ et [ATS pour les ressources locales](https://developer.apple.com/documentation/b
 ## Version et renouvellement des builds signées
 
 La version mobile suit le jalon fonctionnel majeur. Dans pubspec.yaml,
-`2.0.0+3` donne CFBundleShortVersionString 2.0.0 et CFBundleVersion 3.
+`2.0.0+4` donne CFBundleShortVersionString 2.0.0 et CFBundleVersion 4.
 Le compteur augmente à chaque nouvelle build destinée à la distribution
 (V1 1.0.0+2). Le contrat REST reste /api/v1. La version mobile ne crée
 aucun tag ni aucune publication.
 
-Les profils des deux applications contrôlés le 16 décembre 2026 expirent
+Les profils des deux applications contrôlés le 17 décembre 2026 expirent
 le **22 décembre 2026 à 03:29:13 UTC**. Conserver les sources et les verrous.
 Une ancienne application signée ne garantit plus le retour arrière après
 expiration.

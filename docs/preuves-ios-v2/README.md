@@ -1,4 +1,20 @@
-# Preuves iPhone 14 Pro — 16 décembre 2026
+# Qualification finale — 17 décembre 2026
+
+Les captures PNG du dossier build4 ont été obtenues via WebDriverAgent
+sur iPhone 14 Pro. Les preuves relient [écrans et actions](../qualification-ios-v2.md),
+[extraits de l’arbre XCUITest](build4/xcuitest.json), [traces serveur UTC](build4/http.txt),
+[lectures et écritures de contrôle](build4/api.ndjson) et [empreintes des trois builds](build4/builds.json).
+Le fichier ancienne-piste-build3.png est le seul comparatif de la build 3
+dans ce sous-dossier. Les noms d’état correspondent aux clés du relevé
+XCUITest. Les attributs sont limités aux identifiants, libellés, valeurs,
+types, états de visibilité et activation. Données fictives exclusivement.
+
+Le collecteur temporaire enregistre les réponses effectivement traitées.
+Les tentatives hors ligne sans réponse HTTP n’y figurent pas. Le 500 à
+05:05:26 UTC est volontaire. Les profils, signatures complètes et captures
+de demandes de code sont exclus.
+
+## Essais préliminaires sur la build 3 — 16 décembre 2026
 
 Les captures proviennent de devicectl sur l’appareil physique. Horaires de la
 barre d’état en heure de Paris. Les [événements HTTP](http.txt) sont en UTC.

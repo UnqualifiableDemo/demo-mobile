@@ -236,6 +236,8 @@ void main() {
     final theme = AppTheme.light;
     expect(theme.scaffoldBackgroundColor, Palette.paper);
     expect(theme.colorScheme.primary, Palette.gold);
+    expect(theme.progressIndicatorTheme.color, Palette.gold);
+    expect(theme.progressIndicatorTheme.linearTrackColor, Palette.divider);
     expect(theme.textTheme.bodyMedium?.fontFamily, 'Jost');
     expect(theme.textTheme.bodyMedium?.fontWeight, FontWeight.w300);
     expect(theme.dialogTheme.shape, AppTheme.square);

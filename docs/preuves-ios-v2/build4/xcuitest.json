@@ -1,0 +1,2356 @@
+{
+  "afterTimeout": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "0 clients enregistrés",
+      "value": "0 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "empty_clients_message",
+      "label": "Aucun client enregistré",
+      "value": "Aucun client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "beforeClose": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "1 client enregistré",
+      "value": "1 client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "PARTICULIER\n0123456789\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Mme. Ada Martin",
+      "value": "Mme. Ada Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Modifier Ada Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "ios-v2-ada@example.org",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "choices": [
+    {
+      "name": "customer_type_individual",
+      "label": "Particulier",
+      "value": "Particulier",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_professional",
+      "label": "Professionnel",
+      "value": "Professionnel",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_association",
+      "label": "Association",
+      "value": "Association",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "clean": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "0 clients enregistrés",
+      "value": "0 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "empty_clients_message",
+      "label": "Aucun client enregistré",
+      "value": "Aucun client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "conflict": [
+    {
+      "name": "client_form",
+      "label": "Nouveau client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": "1",
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": "Test",
+      "type": "XCUIElementTypeTextField",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": "Alex",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": "IOS-V2-ADA@example.org",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_error",
+      "label": "Cette adresse e-mail est déjà utilisée.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Particulier",
+      "value": "Particulier",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "ENREGISTRER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "created": [
+    {
+      "name": "success_message",
+      "label": "Client enregistré",
+      "value": "Client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "back_to_clients_button",
+      "label": "RETOUR AUX CLIENTS",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "deleted": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "1 client enregistré",
+      "value": "1 client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "success_message",
+      "label": "Camille Martin a été supprimé de la liste.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "PARTICULIER\n0123456789\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Mme. Ada Martin",
+      "value": "Mme. Ada Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Modifier Ada Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "ios-v2-ada@example.org",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "deleting": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "false"
+    },
+    {
+      "name": "client_deleting",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "2 clients enregistrés",
+      "value": "2 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "PROFESSIONNEL\n0612345678\nLyon\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Mme. Camille Martin",
+      "value": "Mme. Camille Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "camille.ios@example.org",
+      "value": "camille.ios@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Modifier Camille Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "delete_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "SUPPRIMER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "PARTICULIER\n0123456789\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Mme. Ada Martin",
+      "value": "Mme. Ada Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Modifier Ada Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "ios-v2-ada@example.org",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "dialog": [
+    {
+      "name": "delete_confirmation_dialog",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_delete_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "confirm_delete_button",
+      "label": "SUPPRIMER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "edit": [
+    {
+      "name": "client_form",
+      "label": "Modifier le client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": "1",
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": "Martin",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": "Camille",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": "camille.ios@example.org",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": "0612345678",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": "Paris",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Professionnel",
+      "value": "Professionnel",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "1",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "ENREGISTRER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "errors0": [
+    {
+      "name": "client_form",
+      "label": "Nouveau client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_error",
+      "label": "La civilité est obligatoire.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_error",
+      "label": "Le nom est obligatoire.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_error",
+      "label": "Le prénom est obligatoire.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_error",
+      "label": "L’adresse e-mail est obligatoire.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Sélectionner",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_error",
+      "label": "Le type de client est obligatoire.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "ENREGISTRER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "filled": [
+    {
+      "name": "client_form",
+      "label": "Nouveau client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": "1",
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": "Martin",
+      "type": "XCUIElementTypeTextField",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": "Camille",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": "camille.ios@example.org",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": "0612345678",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": "Paris",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Professionnel",
+      "value": "Professionnel",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "1",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "ENREGISTRER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "form0": [
+    {
+      "name": "client_form",
+      "label": "Nouveau client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": null,
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Sélectionner",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "ENREGISTRER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "fromEmpty": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "1 client enregistré",
+      "value": "1 client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_ffa76f7c-8c0d-40d2-9807-5890521a102c",
+      "label": "PARTICULIER\n0123456789\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_ffa76f7c-8c0d-40d2-9807-5890521a102c",
+      "label": "Mme. Ada Martin",
+      "value": "Mme. Ada Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_ffa76f7c-8c0d-40d2-9807-5890521a102c",
+      "label": "Modifier Ada Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_ffa76f7c-8c0d-40d2-9807-5890521a102c",
+      "label": "ios-v2-ada@example.org",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "initial": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "0 clients enregistrés",
+      "value": "0 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "empty_clients_message",
+      "label": "Aucun client enregistré",
+      "value": "Aucun client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "left": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "2 clients enregistrés",
+      "value": "2 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "PROFESSIONNEL\n0612345678\nLyon\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Mme. Camille Martin",
+      "value": "Mme. Camille Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Modifier Camille Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "camille.ios@example.org",
+      "value": "camille.ios@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "delete_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "SUPPRIMER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "PARTICULIER\n0123456789\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Mme. Ada Martin",
+      "value": "Mme. Ada Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Modifier Ada Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "ios-v2-ada@example.org",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "loading": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_loading",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "missing": [
+    {
+      "name": "client_form",
+      "label": "Modifier le client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": "1",
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": "Martin",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": "Ada",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": "0123456789",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": "Tours",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Particulier",
+      "value": "Particulier",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "1",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "client_not_found",
+      "label": "Ce client n’est plus disponible. Revenez à la liste pour l’actualiser.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "ENREGISTRER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "false"
+    }
+  ],
+  "missingRefresh": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "0 clients enregistrés",
+      "value": "0 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "empty_clients_message",
+      "label": "Aucun client enregistré",
+      "value": "Aucun client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "offlineRead": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "network_error",
+      "label": "Connexion au serveur impossible.",
+      "value": "Connexion au serveur impossible.",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "retry_clients_button",
+      "label": "RÉESSAYER LE CHARGEMENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "offlineWrite": [
+    {
+      "name": "client_form",
+      "label": "Modifier le client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": "1",
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": "Martin",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": "Ada",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": "0123456789",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": "Tours",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Particulier",
+      "value": "Particulier",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "1",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "network_error",
+      "label": "Connexion au serveur impossible. Enregistrement incertain. Vérifiez avant de réessayer.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "VÉRIFIER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "recovered": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "0 clients enregistrés",
+      "value": "0 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "empty_clients_message",
+      "label": "Aucun client enregistré",
+      "value": "Aucun client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "reopened": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "1 client enregistré",
+      "value": "1 client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "PARTICULIER\n0123456789\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Mme. Ada Martin",
+      "value": "Mme. Ada Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Modifier Ada Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "ios-v2-ada@example.org",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "reset": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "0 clients enregistrés",
+      "value": "0 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "empty_clients_message",
+      "label": "Aucun client enregistré",
+      "value": "Aucun client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "right": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "2 clients enregistrés",
+      "value": "2 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "PROFESSIONNEL\n0612345678\nLyon\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "delete_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "SUPPRIMER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Mme. Camille Martin",
+      "value": "Mme. Camille Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "camille.ios@example.org",
+      "value": "camille.ios@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "PARTICULIER\n0123456789\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Mme. Ada Martin",
+      "value": "Mme. Ada Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Modifier Ada Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "ios-v2-ada@example.org",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "saving": [
+    {
+      "name": "client_form",
+      "label": "Nouveau client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": "1",
+      "type": "XCUIElementTypeButton",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": "Martin",
+      "type": "XCUIElementTypeTextField",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": "Camille",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": "camille.ios@example.org",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": "0612345678",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": "Paris",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Professionnel",
+      "value": "Professionnel",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "1",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_saving",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "false"
+    },
+    {
+      "name": "save_client_button",
+      "label": "ENREGISTRER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "false"
+    }
+  ],
+  "server": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "server_error",
+      "label": "Le serveur a rencontré une erreur.",
+      "value": "Le serveur a rencontré une erreur.",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "retry_clients_button",
+      "label": "RÉESSAYER LE CHARGEMENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "single": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "1 client enregistré",
+      "value": "1 client enregistré",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "PROFESSIONNEL\n0612345678\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Mme. Camille Martin",
+      "value": "Mme. Camille Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Modifier Camille Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "camille.ios@example.org",
+      "value": "camille.ios@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "timeout": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "timeout_error",
+      "label": "Le délai de réponse est dépassé.",
+      "value": "Le délai de réponse est dépassé.",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "retry_clients_button",
+      "label": "RÉESSAYER LE CHARGEMENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "two": [
+    {
+      "name": "clients_screen",
+      "label": "Mes clients",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "new_client_button",
+      "label": "NOUVEAU CLIENT",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_count",
+      "label": "2 clients enregistrés",
+      "value": "2 clients enregistrés",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "clients_list",
+      "label": null,
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "PROFESSIONNEL\n0612345678\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Mme. Camille Martin",
+      "value": "Mme. Camille Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "Modifier Camille Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_6065edeb-4746-4cc9-9333-d438ff39c72b",
+      "label": "camille.ios@example.org",
+      "value": "camille.ios@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_card_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "PARTICULIER\n0123456789\nParis\nNotifications par e-mail : oui\nNotifications par SMS : non",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_name_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Mme. Ada Martin",
+      "value": "Mme. Ada Martin",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "edit_client_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "Modifier Ada Martin",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "client_email_801ca51b-b137-4bfc-8b0d-5b9531088026",
+      "label": "ios-v2-ada@example.org",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "uncertain": [
+    {
+      "name": "client_form",
+      "label": "Modifier le client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": "1",
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": "Martin",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": "Ada",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": "0123456789",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": "Lille",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Particulier",
+      "value": "Particulier",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "1",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "timeout_error",
+      "label": "Le délai de réponse est dépassé. Enregistrement incertain. Vérifiez avant de réessayer.",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "VÉRIFIER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "updated": [
+    {
+      "name": "success_message",
+      "label": "Client modifié",
+      "value": "Client modifié",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "back_to_clients_button",
+      "label": "RETOUR AUX CLIENTS",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ],
+  "verified": [
+    {
+      "name": "client_form",
+      "label": "Modifier le client",
+      "value": null,
+      "type": "XCUIElementTypeOther",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_male_radio",
+      "label": "M.",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "civility_female_radio",
+      "label": "Mme.",
+      "value": "1",
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "lastname_input",
+      "label": "Nom",
+      "value": "Martin",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "firstname_input",
+      "label": "Prénom",
+      "value": "Ada",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_input",
+      "label": "Adresse e-mail",
+      "value": "ios-v2-ada@example.org",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "phone_input",
+      "label": "Téléphone",
+      "value": "0123456789",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "city_input",
+      "label": "Ville",
+      "value": "Lille",
+      "type": "XCUIElementTypeTextField",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "customer_type_dropdown",
+      "label": "Particulier",
+      "value": "Particulier",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "email_notifications_checkbox",
+      "label": "Notifications par e-mail",
+      "value": "1",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "sms_notifications_checkbox",
+      "label": "Notifications par SMS",
+      "value": "0",
+      "type": "XCUIElementTypeSwitch",
+      "visible": "false",
+      "enabled": "true"
+    },
+    {
+      "name": "verification_result",
+      "label": "Client trouvé sur le serveur. Contrôlez sa fiche avant de poursuivre.",
+      "value": "Client trouvé sur le serveur. Contrôlez sa fiche avant de poursuivre.",
+      "type": "XCUIElementTypeStaticText",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "cancel_button",
+      "label": "ANNULER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    },
+    {
+      "name": "save_client_button",
+      "label": "ENREGISTRER",
+      "value": null,
+      "type": "XCUIElementTypeButton",
+      "visible": "true",
+      "enabled": "true"
+    }
+  ]
+}

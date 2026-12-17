@@ -151,3 +151,30 @@ clients_list, y compris si empty_clients_message est présent.
 Le bouton save_client_button conserve son identifiant lorsque son libellé
 devient VÉRIFIER. Voir la [qualification physique V2](qualification-ios-v2.md)
 pour distinguer les observations XCUITest des tests de widgets.
+
+### Relevé physique du 17 décembre 2026 — 2.0.0+4
+
+[Extraits de l’arbre XCUITest](preuves-ios-v2/build4/xcuitest.json)
+organisés par état. Les 26 identifiants statiques principaux, cinq erreurs
+V1 et cinq motifs de carte ont été retrouvés. Pour ces derniers, concaténer
+le préfixe et l’UUID v4 complet obtenu depuis l’API, sans supprimer les
+tirets. Par exemple, edit_client_6065edeb-4746-4cc9-9333-d438ff39c72b
+a ouvert l’édition de Camille. Le glissement révèle delete_client_ avec
+le même suffixe, dans les deux sens.
+
+| État du relevé | Observation |
+|---|---|
+| initial, reset | clients_list présent, visibilité false à vide. Cibler la zone de défilement et vérifier empty_clients_message |
+| errors0 | Les cinq erreurs sont présentes. customer_type_error hors écran, faire défiler avant d’exiger sa visibilité |
+| choices, filled | Les trois options ont leurs identifiants. Le type choisi est lisible sur le contrôle fermé |
+| saving, deleting, loading | client_saving, client_deleting et clients_loading visibles sous latence contrôlée |
+| conflict | email_error visible avec le texte du conflit et les champs conservés |
+| missing | client_not_found après suppression externe |
+| offlineRead, offlineWrite | network_error, retry_clients_button en lecture et save_client_button avec libellé VÉRIFIER en écriture |
+| server, timeout, verified | server_error, timeout_error et verification_result observés |
+
+Les deux états configuration_error et validation_error générique n’ont
+pas été provoqués physiquement. La build utilise une origine valide et le
+formulaire intercepte les erreurs de saisie courantes. Les tests développeur
+couvrent les conversions d’erreur correspondantes. Ne pas imposer la
+présence systématique des indicateurs transitoires sur un réseau rapide.

@@ -1,0 +1,20 @@
+[
+  {
+    "version": "1.0.0",
+    "build": "2",
+    "bundle": "fr.unqualifiable.demoMobile",
+    "sha256_App.framework/App": "37325b75631799ec4f537c3f4fda7928e2a1d2ccc7af49af42b688c2e787b350"
+  },
+  {
+    "version": "2.0.0",
+    "build": "3",
+    "bundle": "fr.unqualifiable.demoMobile",
+    "sha256_App.framework/App": "4ed830fc4ccb07d350d662f36bdf0c611e86f24affd923d5a6c4cc38ce18c36b"
+  },
+  {
+    "version": "2.0.0",
+    "build": "4",
+    "bundle": "fr.unqualifiable.demoMobile",
+    "sha256_App.framework/App": "1ac0be7f4608fa0c6596f54e95df04c4958c5a62bcef081241d475ead00c4639"
+  }
+]
