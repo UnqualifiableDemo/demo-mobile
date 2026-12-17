@@ -1,6 +1,6 @@
 # Qualification physique iOS V2 — 17 décembre 2026
 
-> Les noms et courriels fictifs ont été harmonisés après les essais. Les captures originales conservent les anciennes valeurs. Les traces textuelles adaptées ne constituent pas une nouvelle exécution.
+> Rectification documentaire. Les observations ci-dessous reprennent les identités originales du commit `6b07044`. Les fichiers JSON et NDJSON de la copie courante ont été adaptés ensuite pour la démonstration Anne Aumaly. Ils ne constituent pas un nouveau passage sur iPhone.
 
 **GO technique pour l’automatisation V2, après validation du rapport.**
 Les huit parcours ont été exécutés sur iPhone 14 Pro, iOS 27.2.1, avec
@@ -34,7 +34,7 @@ sont séparées des essais préliminaires.
 ## 1. Création Flutter — réussi
 
 - **Préconditions et actions.** Liste vide. Contrôle du formulaire vide,
-  puis saisie d’Anne Aumaly, Mme., anne.ios@example.org, 0612345678,
+  puis saisie de Camille Martin, Mme., camille.ios@example.org, 0612345678,
   Paris, professionnel, e-mail activé et SMS désactivé. Double appui sur
   Enregistrer pendant que le serveur était brièvement suspendu.
 - **Attendu.** Un seul POST, confirmation après le 201, compteur à un,
@@ -50,13 +50,13 @@ sont séparées des essais préliminaires.
 
 ## 2. Création API et actualisation — réussi
 
-- **Préconditions et actions.** Anne déjà affichée, POST d’Anne Aumaly
+- **Préconditions et actions.** Camille Martin déjà affichée, POST d’Ada Martin
   via HTTP puis geste vers le bas. Après réinitialisation du serveur,
   nouvelle création depuis une liste vide et même geste.
 - **Attendu.** Carte ajoutée, ordre serveur, zéro initial conservé et
   compteur incrémenté dans les deux cas.
 - **Observé.** POST 201, puis GET Dart 200. Deux fiches dans l’ordre
-  Anne (Flutter) puis Anne (API), UUID 801ca51b-b137-4bfc-8b0d-5b9531088026 pour Anne.
+  Camille (Flutter) puis Ada (API), UUID 801ca51b-b137-4bfc-8b0d-5b9531088026 pour Ada.
   Après réinitialisation, passage de zéro à un, UUID distinct.
   [Liste peuplée](preuves-ios-v2/build4/two.png) et
   [départ à vide](preuves-ios-v2/build4/fromEmpty.png).
@@ -65,7 +65,7 @@ sont séparées des essais préliminaires.
 ## 3. Modification Flutter — réussi
 
 - **Préconditions et actions.** Deux clients. Lecture individuelle de
-  Anne, appui sur le crayon, remplacement de Paris par Lyon et validation.
+  Camille, appui sur le crayon, remplacement de Paris par Lyon et validation.
 - **Attendu.** PUT 200, confirmation et UUID conservé.
 - **Observé.** « Client modifié ». Les deux GET encadrant le PUT montrent
   que seule city a changé. [Confirmation](preuves-ios-v2/build4/updated.png).
@@ -78,7 +78,7 @@ sont séparées des essais préliminaires.
 
 - **Préconditions et actions.** Deux fiches. Glissement vers la droite,
   annulation, GET de contrôle, glissement vers la gauche, confirmation.
-- **Attendu.** Annulation sans effet, puis DELETE 204, retrait d’Anne,
+- **Attendu.** Annulation sans effet, puis DELETE 204, retrait de Camille,
   compteur à un et GET individuel 404.
 - **Observé.** Deux fiches après annulation. Action delete_client suivie
   du même UUID dans les deux sens. client_deleting visible pendant l’attente.
@@ -90,8 +90,15 @@ sont séparées des essais préliminaires.
 
 ## 5. Unicité — réussi
 
-- **Préconditions et actions.** Anne créée par API. Tentative de création
-  d’Alex Test avec IOS-V2-ANNE@example.org au lieu de ios-v2-anne@example.org.
+Contrôle croisé au commit `6b07044`, dans `docs/preuves-ios-v2/build4/`.
+Le POST 201 de `api.ndjson` contient l’adresse en minuscules. Le champ saisi dans
+`xcuitest.json` contient la même adresse en majuscules. Le [journal HTTP](preuves-ios-v2/build4/http.txt)
+confirme le POST Dart 409 à 05:04:16 UTC le 17 décembre 2026. Ce journal seul
+ne contient pas le corps envoyé. Les deux valeurs concordent après conversion
+en minuscules. La cliente de ce contrôle est celle créée par API.
+
+- **Préconditions et actions.** Ada créée par API. Tentative de création
+  d’Alex Test avec IOS-V2-ADA@example.org au lieu de ios-v2-ada@example.org.
 - **Attendu.** Conflit, saisie intacte et aucun doublon.
 - **Observé.** POST 409. « Cette adresse e-mail est déjà utilisée. »
   sous le champ. Nom, prénom et adresse conservés. GET de la collection
@@ -100,7 +107,7 @@ sont séparées des essais préliminaires.
 
 ## 6. Durée de vie des données — réussi
 
-- **Préconditions et actions.** Anne seule. Arrêt complet de Flutter via
+- **Préconditions et actions.** Ada seule. Arrêt complet de Flutter via
   WebDriverAgent, état processus 1, relance, puis arrêt et redémarrage
   du serveur seul, sans DELETE. Actualisation par geste.
 - **Attendu.** Même client après relance mobile, aucun après relance API.

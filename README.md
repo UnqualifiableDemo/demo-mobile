@@ -24,3 +24,7 @@ La cible iOS utilise l’identifiant de bundle `fr.unqualifiable.demoMobile`. La
 - [Contrat d’accessibilité iOS](docs/accessibility-contract.md)
 - [Qualification sur iPhone physique](docs/qualification-ios-v1.md)
 - [Bilan de développement](docs/development-v1.md)
+
+## Compatibilité V2
+
+[Notes candidates et dépendances](docs/release-v2.md) pour demo-mobile 2.0.0+4, demo-api 1.0.0 et demo-automation 2.0.0.
