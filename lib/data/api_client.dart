@@ -37,7 +37,7 @@ class ApiClient {
         !['', '/'].contains(base.path)) {
       throw ClientFailure.configuration;
     }
-    final request = http.Request(method, base.resolve('/api/v1/$path'))
+    final request = http.Request(method, base.resolve('/api/v2/$path'))
       ..followRedirects = false;
     request.headers['Accept'] = 'application/json';
     if (body != null) {
@@ -55,17 +55,17 @@ class ApiClient {
       final data = jsonDecode(utf8.decode(response.bodyBytes));
       if (status == expected) return data;
       final code = data is Map ? data['code'] : null;
-      if (status == 409 && code == 'EMAIL_ALREADY_EXISTS') {
+      if (status == 409 && code == 'MAIL_DEJA_UTILISE') {
         throw const ClientValidationException(
           ClientField.email,
           'Cette adresse e-mail est déjà utilisée.',
         );
       }
-      if (status == 404 && code == 'CLIENT_NOT_FOUND')
+      if (status == 404 && code == 'CLIENT_INTROUVABLE')
         throw ClientFailure.missing;
       if (status == 422 &&
-          (code == 'INVALID_FIELD' || code == 'INVALID_REQUEST')) {
-        if (data['field'] == 'email') {
+          (code == 'CHAMP_INVALIDE' || code == 'REQUETE_INVALIDE')) {
+        if (data['champ'] == 'mail') {
           throw const ClientValidationException(
             ClientField.email,
             'Adresse e-mail invalide.',

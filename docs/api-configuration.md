@@ -30,7 +30,7 @@ flutter build ios --release --dart-define="API_BASE_URL=$API_BASE_URL"
 ```
 
 L’origine doit commencer par http:// ou https://, sans chemin métier,
-identifiants, paramètres ni fragment. L’application ajoute /api/v1.
+identifiants, paramètres ni fragment. L’application 2.2.0 ajoute `/api/v2` avec demo-api 1.2.0.
 Une configuration absente ou incorrecte produit un diagnostic. Une adresse
 qui change nécessite une nouvelle compilation. Ne pas versionner la valeur.
 
@@ -81,9 +81,9 @@ et [ATS pour les ressources locales](https://developer.apple.com/documentation/b
 ## Version et renouvellement des builds signées
 
 La version mobile suit le jalon fonctionnel majeur. Dans pubspec.yaml,
-`2.0.0+4` donne CFBundleShortVersionString 2.0.0 et CFBundleVersion 4.
+`2.2.0+5` donne CFBundleShortVersionString 2.2.0 et CFBundleVersion 5.
 Le compteur augmente à chaque nouvelle build destinée à la distribution
-(V1 1.0.0+2). Le contrat REST reste /api/v1. La version mobile ne crée
+(V1 1.0.0+2). La version publiée 2.0.0+4 utilise `/api/v1`. La version mobile ne crée
 aucun tag ni aucune publication.
 
 Les profils des deux applications contrôlés le 17 décembre 2026 expirent

@@ -1,5 +1,7 @@
 # Unqualifiable Demo
 
+La version 2.2.0+5 utilise le contrat français `/api/v2/clients`. Démarrer [demo-api 1.2.0](https://github.com/UnqualifiableDemo/demo-api/tree/v1.2.0) et recompiler Flutter. Conserver une origine sans chemin pour `API_BASE_URL`.
+
 La V2 mobile gère les clients via demo-api. Le serveur conserve les données
 en mémoire tant que son processus reste actif. Tirer la liste vers le bas
 pour voir les modifications faites par un autre consommateur.
@@ -27,6 +29,6 @@ La cible iOS utilise l’identifiant de bundle `fr.unqualifiable.demoMobile`. La
 
 ## Compatibilité V2
 
-La [build 2.0.0+4](docs/release-v2.md) utilise [demo-api 1.0.0](https://github.com/UnqualifiableDemo/demo-api). Installer d’abord le serveur avec Python 3.14.6 et uv en suivant son README. Pour un iPhone, prévoir macOS, Xcode, une signature valide et un réseau privé commun. Le [guide iOS](docs/api-configuration.md) détaille les commandes de démarrage et de compilation.
+L’ancienne [build 2.0.0+4](docs/release-v2.md) utilise [demo-api 1.0.0](https://github.com/UnqualifiableDemo/demo-api). Installer d’abord le serveur avec Python 3.14.6 et uv en suivant son README. Pour un iPhone, prévoir macOS, Xcode, une signature valide et un réseau privé commun. Le [guide iOS](docs/api-configuration.md) détaille les commandes de démarrage et de compilation.
 
 Le code est sous [licence MIT](LICENSE). Les fichiers de la police Jost sont distribués sous [SIL OFL 1.1](assets/fonts/OFL.txt).

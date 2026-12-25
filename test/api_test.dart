@@ -3,7 +3,6 @@ import 'dart:convert';
 
 import 'package:demo_mobile/data/api_client.dart';
 import 'package:demo_mobile/data/api_client_repository.dart';
-import 'package:demo_mobile/domain/client.dart';
 import 'package:demo_mobile/domain/client_repository.dart';
 import 'package:demo_mobile/main.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -19,8 +18,8 @@ const origin = 'http://example.test:8000';
 final entity = {
   ...clientPayload(details()),
   'id': uuid,
-  'phone': '0123',
-  'city': null,
+  'telephone': '0123',
+  'ville': null,
 };
 http.Response reply(Object? body, [int status = 200]) =>
     http.Response.bytes(utf8.encode(jsonEncode(body)), status);
@@ -40,13 +39,13 @@ ApiClientRepository repository(
 
 void main() {
   test('énumérations, accents, champs nuls et téléphone texte', () {
-    for (final civility in Civility.values) {
-      for (final type in CustomerType.values) {
+    for (final civility in ['monsieur', 'madame']) {
+      for (final type in ['particulier', 'professionnel', 'association']) {
         final json = {
           ...entity,
-          'civility': civility.name,
-          'customerType': type.name,
-          'firstname': 'Élodie',
+          'civilite': civility,
+          'typeClient': type,
+          'prenom': 'Élodie',
         };
         final client = parseClient(json);
         expect(client.id, uuid);
@@ -57,8 +56,8 @@ void main() {
     }
     for (final bad in [
       {'id': '42'},
-      {'civility': 'Mme.'},
-      {'emailNotifications': 1},
+      {'civilite': 'Mme.'},
+      {'notificationsMail': 1},
     ]) {
       expect(
         () => parseClient({...entity, ...bad}),
@@ -74,7 +73,7 @@ void main() {
       final item = methods.length >= 3;
       expect(
         request.url.toString(),
-        '$origin/api/v1/clients${item ? "/$uuid" : ""}',
+        '$origin/api/v2/clients${item ? "/$uuid" : ""}',
       );
       if (request.method == 'GET') return reply(item ? entity : [entity]);
       if (request.method == 'DELETE') return http.Response('', 204);
@@ -107,10 +106,10 @@ void main() {
     }
   });
   for (final (status, code, error) in [
-    (404, 'CLIENT_NOT_FOUND', ClientFailure.missing),
-    (422, 'INVALID_FIELD', ClientFailure.invalid),
-    (422, 'INVALID_REQUEST', ClientFailure.invalid),
-    (500, 'INTERNAL_ERROR', ClientFailure.server),
+    (404, 'CLIENT_INTROUVABLE', ClientFailure.missing),
+    (422, 'CHAMP_INVALIDE', ClientFailure.invalid),
+    (422, 'REQUETE_INVALIDE', ClientFailure.invalid),
+    (500, 'ERREUR_INTERNE', ClientFailure.server),
     (201, '', ClientFailure.response),
   ]) {
     test('PUT $status $code', () async {
@@ -177,7 +176,7 @@ void main() {
     await tester.pump();
     expect(id('client_saving'), findsOneWidget);
     await tester.tap(id('save_client_button'));
-    write.complete(reply({'code': 'EMAIL_ALREADY_EXISTS'}, 409));
+    write.complete(reply({'code': 'MAIL_DEJA_UTILISE'}, 409));
     await tester.pumpAndSettle();
     expect(writes, 1);
     expect(id('email_error'), findsOneWidget);
@@ -210,7 +209,7 @@ void main() {
   ) async {
     final repo = repository(
       (_) async =>
-          reply({'code': 'INTERNAL_ERROR', 'detail': 'trace technique'}, 500),
+          reply({'code': 'ERREUR_INTERNE', 'detail': 'trace technique'}, 500),
     );
     await tester.pumpWidget(DemoApp(repository: repo));
     await tester.pumpAndSettle();
@@ -223,7 +222,7 @@ void main() {
     final repo = repository((request) async {
       if (request.method == 'GET') return reply(removed ? [] : [entity]);
       removed = true;
-      return reply({'code': 'CLIENT_NOT_FOUND'}, 404);
+      return reply({'code': 'CLIENT_INTROUVABLE'}, 404);
     });
     await tester.pumpWidget(DemoApp(repository: repo));
     await tester.pumpAndSettle();

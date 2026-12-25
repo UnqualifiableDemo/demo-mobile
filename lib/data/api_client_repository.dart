@@ -2,16 +2,23 @@ import '../domain/client.dart';
 import '../domain/client_repository.dart';
 import 'api_client.dart';
 
+const _civilites = {Civility.male: 'monsieur', Civility.female: 'madame'};
+const _types = {
+  CustomerType.individual: 'particulier',
+  CustomerType.professional: 'professionnel',
+  CustomerType.association: 'association',
+};
+
 Map<String, Object?> clientPayload(ClientDetails details) => {
-  'civility': details.civility.name,
-  'lastname': details.lastname,
-  'firstname': details.firstname,
-  'email': details.email,
-  'phone': details.phone,
-  'city': details.city,
-  'customerType': details.customerType.name,
-  'emailNotifications': details.emailNotifications,
-  'smsNotifications': details.smsNotifications,
+  'civilite': _civilites[details.civility]!,
+  'nom': details.lastname,
+  'prenom': details.firstname,
+  'mail': details.email,
+  'telephone': details.phone,
+  'ville': details.city,
+  'typeClient': _types[details.customerType]!,
+  'notificationsMail': details.emailNotifications,
+  'notificationsSms': details.smsNotifications,
 };
 
 final _uuid = RegExp(
@@ -22,15 +29,15 @@ final _uuid = RegExp(
 Client parseClient(Object? value, {String? expectedId}) {
   if (value case {
     'id': String id,
-    'civility': String civility,
-    'lastname': String lastname,
-    'firstname': String firstname,
-    'email': String email,
-    'phone': String? phone,
-    'city': String? city,
-    'customerType': String type,
-    'emailNotifications': bool mail,
-    'smsNotifications': bool sms,
+    'civilite': String civility,
+    'nom': String lastname,
+    'prenom': String firstname,
+    'mail': String email,
+    'telephone': String? phone,
+    'ville': String? city,
+    'typeClient': String type,
+    'notificationsMail': bool mail,
+    'notificationsSms': bool sms,
   }) {
     if (!_uuid.hasMatch(id) || (expectedId != null && id != expectedId))
       throw ClientFailure.response;
@@ -38,18 +45,20 @@ Client parseClient(Object? value, {String? expectedId}) {
       return Client(
         id,
         ClientDetails(
-          civility: Civility.values.byName(civility),
+          civility: _civilites.keys.firstWhere(
+            (key) => _civilites[key] == civility,
+          ),
           lastname: lastname,
           firstname: firstname,
           email: email,
           phone: phone,
           city: city,
-          customerType: CustomerType.values.byName(type),
+          customerType: _types.keys.firstWhere((key) => _types[key] == type),
           emailNotifications: mail,
           smsNotifications: sms,
         ),
       );
-    } on ArgumentError {
+    } on StateError {
       throw ClientFailure.response;
     }
   }

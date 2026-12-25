@@ -1,5 +1,11 @@
 # Journal des changements
 
+## 2.2.0+5 — 2026-12-25
+
+- Passage au contrat français `/api/v2/clients` de demo-api 1.2.0.
+- Lecture et écriture des champs et énumérations en français, prise en charge des nouveaux codes d’erreur.
+- Conservation des identifiants d’accessibilité et de la configuration par `API_BASE_URL`.
+
 ## 2.0.0+4 — Candidate v2.0.0
 
 - Gestion des clients via le contrat REST v1, sans stockage de secours.
