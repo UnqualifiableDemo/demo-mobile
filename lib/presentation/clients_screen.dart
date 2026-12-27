@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 
 import '../domain/client.dart';
@@ -40,6 +41,11 @@ class _ClientsScreenState extends State<ClientsScreen> {
     } catch (_) {
       // FutureBuilder affiche l’erreur, y compris pendant une actualisation.
     }
+  }
+
+  Future<void> _reloadList() {
+    setState(() => _deleteMessage = null);
+    return _refresh();
   }
 
   Future<void> _openForm([Client? current]) async {
@@ -151,15 +157,31 @@ class _ClientsScreenState extends State<ClientsScreen> {
                     children: [
                       Padding(
                         padding: const EdgeInsets.all(Spacing.gutter),
-                        child: Align(
-                          alignment: Alignment.centerLeft,
-                          child: identifiedControl(
-                            'new_client_button',
-                            FilledButton(
-                              onPressed: _deleting ? null : _openForm,
-                              child: const Text('NOUVEAU CLIENT'),
+                        child: Wrap(
+                          spacing: Spacing.gap,
+                          runSpacing: Spacing.gap,
+                          children: [
+                            identifiedControl(
+                              'new_client_button',
+                              FilledButton(
+                                onPressed: _deleting || (kIsWeb && waiting)
+                                    ? null
+                                    : _openForm,
+                                child: const Text('NOUVEAU CLIENT'),
+                              ),
                             ),
-                          ),
+                            if (kIsWeb)
+                              identifiedControl(
+                                'refresh_clients_button',
+                                TextButton.icon(
+                                  onPressed: _deleting || waiting
+                                      ? null
+                                      : _reloadList,
+                                  icon: const Icon(Icons.refresh),
+                                  label: const Text('RAFRAÎCHIR'),
+                                ),
+                              ),
+                          ],
                         ),
                       ),
                       if (_deleting)
@@ -229,10 +251,7 @@ class _ClientsScreenState extends State<ClientsScreen> {
                             AbsorbPointer(
                               absorbing: _deleting || waiting,
                               child: RefreshIndicator(
-                                onRefresh: () async {
-                                  setState(() => _deleteMessage = null);
-                                  await _refresh();
-                                },
+                                onRefresh: _reloadList,
                                 child: ListView.builder(
                                   physics:
                                       const AlwaysScrollableScrollPhysics(),

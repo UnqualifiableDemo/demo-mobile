@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 
 import '../domain/client.dart';
@@ -33,6 +34,12 @@ class _ClientCardState extends State<ClientCard> {
   @override
   Widget build(BuildContext context) {
     final client = widget.client;
+    if (kIsWeb) {
+      return Semantics(
+        identifier: 'client_card_${client.id}',
+        child: _face(client),
+      );
+    }
     final offset = _offset;
     final duration =
         _dragOffset != null || MediaQuery.disableAnimationsOf(context)
@@ -158,6 +165,15 @@ class _ClientCardState extends State<ClientCard> {
                 icon: const Icon(Icons.edit_outlined),
               ),
             ),
+            if (kIsWeb)
+              identifiedControl(
+                'delete_client_${client.id}',
+                IconButton(
+                  onPressed: widget.onDelete,
+                  tooltip: 'Supprimer ${client.fullName}',
+                  icon: const Icon(Icons.delete_outline),
+                ),
+              ),
           ],
         ),
         const SizedBox(height: Spacing.gap),

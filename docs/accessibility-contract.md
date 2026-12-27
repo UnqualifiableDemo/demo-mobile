@@ -1,4 +1,4 @@
-# Contrat d’accessibilité V1
+# Contrat d’accessibilité iOS et Web
 
 > Les noms et courriels fictifs ont été harmonisés après les essais. Les captures originales conservent les anciennes valeurs. Les traces textuelles adaptées ne constituent pas une nouvelle exécution.
 
@@ -14,7 +14,23 @@ Les identifiants sont émis via `Semantics.identifier`. Ils sont indépendants d
 | Carte | `client_card_<id>`, `client_name_<id>`, `client_email_<id>`, `edit_client_<id>`, `delete_client_<id>` |
 | Confirmation | `success_message`, `back_to_clients_button`, `delete_confirmation_dialog`, `confirm_delete_button`, `cancel_delete_button` |
 
-Les champs utilisent des libellés et exposent le texte saisi via la sémantique d’édition Flutter. Les radios et cases à cocher fournissent leur état par le composant standard. Le choix courant donne le libellé du type de client. Les options sont présentes dans le menu ouvert. L’action de suppression apparaît dans l’arbre de la carte ouverte. Le crayon porte le libellé « Modifier » suivi du nom du client. Les erreurs sont annoncées via une région dynamique.
+Les champs utilisent des libellés et exposent le texte saisi via la sémantique d’édition Flutter. Les radios et cases à cocher fournissent leur état par le composant standard. Le choix courant donne le libellé du type de client. Les options sont présentes dans le menu ouvert. Sur iOS, l’action de suppression apparaît dans l’arbre de la carte ouverte. Le crayon porte le libellé « Modifier » suivi du nom du client. Les erreurs sont annoncées via une région dynamique.
+
+## Web dans Chromium
+
+Au démarrage Web, Flutter maintient la sémantique active. Chaque identifiant
+est exposé par l’attribut HTML `flt-semantics-identifier`. La liste est
+virtualisée. Faire défiler les cartes avant de chercher une fiche hors écran.
+
+| Contrôle | Repère et comportement |
+|---|---|
+| Actualisation | `[flt-semantics-identifier="refresh_clients_button"]` sur Web uniquement, près de `new_client_button`. Disponible à vide, désactivé pendant le chargement ou la suppression. Sur iOS, tirer la liste vers le bas. |
+| Carte | `client_card_<id>`, `edit_client_<id>` et `delete_client_<id>` utilisent l’UUID intégral. Sur Web, la corbeille est visible près du crayon. Tab puis Entrée ou clic ouvrent `delete_confirmation_dialog`. Sur iOS, glisser dans un sens ou dans l’autre. |
+| Confirmation | `confirm_delete_button` et `cancel_delete_button` gardent les mêmes identifiants sur les deux plateformes. |
+| Saisie | Cibler l’enfant input de l’identifiant du champ et attendre `input:focus[form]` avant de saisir ou de relire la propriété value. |
+| Choix | Radios et cases exposent aria-checked. Après sélection, vérifier le nom accessible du bouton du type de client. |
+
+Voir le [guide de démarrage Web](web.md).
 
 ## Matrice iOS physique
 

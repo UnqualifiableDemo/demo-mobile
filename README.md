@@ -1,5 +1,7 @@
 # Unqualifiable Demo
 
+[Compiler et servir Flutter Web](docs/web.md)
+
 La version 2.2.0+5 utilise le contrat français `/api/v2/clients`. Démarrer [demo-api 1.2.0](https://github.com/UnqualifiableDemo/demo-api/tree/v1.2.0) et recompiler Flutter. Conserver une origine sans chemin pour `API_BASE_URL`.
 
 La V2 mobile gère les clients via demo-api. Le serveur conserve les données

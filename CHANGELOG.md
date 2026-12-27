@@ -1,5 +1,13 @@
 # Journal des changements
 
+## 2.3.0+6
+
+Flutter Web et iOS utilisent la même API française configurable. Le parcours Web expose les commandes accessibles aux tests automatisés.
+
+## Non publié
+
+- Flutter Web active Semantics et propose la suppression et le rafraîchissement par boutons. Le contrat d’accessibilité décrit les contrôles iOS et Web.
+
 ## 2.2.0+5 — 2026-12-25
 
 - Passage au contrat français `/api/v2/clients` de demo-api 1.2.0.
